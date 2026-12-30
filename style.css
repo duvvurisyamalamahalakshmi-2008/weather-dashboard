@@ -1,0 +1,78 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+body{
+    font-family: Arial,sans-serif;
+    background: #eaf2fb;
+    min-height: 100vh;
+    padding: 30px;
+}
+.container{
+    max-width: 900px;
+    margin: auto;
+    text-align:center;
+}
+h1{
+    margin-bottom: 25px;
+    color: #243b53;
+}
+input{
+    padding: 12px;
+    width:60%;
+    border: 1px solid #ccc;
+    font-size:16px;
+    border-radius:12px;
+}
+button{
+    padding:12px 22px;
+    background-color: #2471a3;
+    color: white;
+    border: none;
+    border-radius:6px;
+    cursor:pointer;
+}
+button:hover{
+    background-color:#1a5276;
+}
+form{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    
+}
+#status{
+    margin: 15px 0;
+    color: #34495e;
+    font-size: 16px;
+}
+#current-weather{
+    background:white;
+    padding: 25px;
+    margin: 20px;
+    border-radius:12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+#forecast{
+    display:grid;
+    grid-template-columns: repeat(5,1fr);
+    gap:15px;
+    margin-top: 20px;
+}
+@media(max-width:768px){
+    #forecast{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+@media(max-width:480px){
+    #forecast{
+        grid-template-columns:1fr;
+    }
+}
+.forecast-card{
+    background:white;
+    padding:15px;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
